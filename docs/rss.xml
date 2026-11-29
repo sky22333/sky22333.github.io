@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>繁星点点</title><link>https://blog.52013120.xyz</link><description>记录点点滴滴</description><copyright>繁星点点</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://blog.52013120.xyz/assets/blog.png</url><title>avatar</title><link>https://blog.52013120.xyz</link></image><lastBuildDate>Mon, 02 Nov 2026 18:13:04 +0000</lastBuildDate><managingEditor>繁星点点</managingEditor><ttl>60</ttl><webMaster>繁星点点</webMaster><item><title>嵌入式家用智能设备刷机与逆向指南</title><link>https://blog.52013120.xyz/post/74.html</link><description># 嵌入式家用智能设备刷机与逆向指南
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>繁星点点</title><link>https://blog.52013120.xyz</link><description>记录点点滴滴</description><copyright>繁星点点</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://blog.52013120.xyz/assets/blog.png</url><title>avatar</title><link>https://blog.52013120.xyz</link></image><lastBuildDate>Sun, 29 Nov 2026 19:40:05 +0000</lastBuildDate><managingEditor>繁星点点</managingEditor><ttl>60</ttl><webMaster>繁星点点</webMaster><item><title>嵌入式家用智能设备刷机与逆向指南</title><link>https://blog.52013120.xyz/post/74.html</link><description># 嵌入式家用智能设备刷机与逆向指南
 
 &gt; 适用：路由器、电视盒子、移动 Wi-Fi、智能音箱、摄像头及 Linux/Android/RTOS 嵌入式设备。</description><guid isPermaLink="true">https://blog.52013120.xyz/post/74.html</guid><pubDate>Fri, 23 Oct 2026 01:53:22 +0000</pubDate></item><item><title>最新轻量级龙虾部署教程</title><link>https://blog.52013120.xyz/post/73.html</link><description>## Windows部署
 
@@ -804,50 +804,7 @@ proxies:
 ![](https://img.erpweb.eu.org/imgs/2025/05/dd3ec9aef6b648a7.png)
 
 
-### 以上客户端配置为简化版本，更多分流信息可以自己研究下。</description><guid isPermaLink="true">https://blog.52013120.xyz/post/53.html</guid><pubDate>Mon, 12 May 2025 21:57:34 +0000</pubDate></item><item><title>caddy给域名用上ECH加密</title><link>https://blog.52013120.xyz/post/52.html</link><description>`caddy`的 [2.10.0正式版本](https://github.com/caddyserver/caddy/releases/tag/v2.10.0) 已经加入了ECH的支持
-
-要使用`caddy`自动配置`ech`则需要编译`cloudflare dns`插件，用于caddy自动添加`DNS`记录
-
-### 编译`caddy`并加入`cloudflare DNS`插件的支持
-1：一键安装`go`环境
-```
-bash &lt;(curl -sSL https://cdn.jsdelivr.net/gh/sky22333/shell@main/go.sh)
-```
-2：下载`xcaddy`
-```
-go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest
-```
-3：编译带`cloudflare dns`插件的`caddy`
-```
-xcaddy build --with github.com/caddy-dns/cloudflare
-```
-此时你的当前目录会生成一个已经包含了`cloudflare dns`插件的`caddy`二进制文件
-
-### 以`debug`模式测试运行
-创建`/etc/caddy/Caddyfile`文件，并写入以下文件
-```
-{
-    debug
-    dns cloudflare xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-    ech ech.example.com
-
-    log {
-        output stdout
-        format console
-        level DEBUG
-    }
-}
-
-test.example.com {
-    root * /tmp
-    file_server browse
-    encode zstd gzip
-}
-```
-#### 配置说明
-`dns cloudflare`这个配置填CF的`区域 DNS API 令牌`
-
-`ech ech.example.com`替换你的任意二级域名，并且解析到你的IP，用于发布`ECH`公钥，或者第三方提供的ECH配置服务域名也行。</description><guid isPermaLink="true">https://blog.52013120.xyz/post/52.html</guid><pubDate>Thu, 24 Apr 2025 10:42:58 +0000</pubDate></item><item><title>通过CF-Workers代理访问网站</title><link>https://blog.52013120.xyz/post/49.html</link><description>### 直接贴代码
+### 以上客户端配置为简化版本，更多分流信息可以自己研究下。</description><guid isPermaLink="true">https://blog.52013120.xyz/post/53.html</guid><pubDate>Mon, 12 May 2025 21:57:34 +0000</pubDate></item><item><title>通过CF-Workers代理访问网站</title><link>https://blog.52013120.xyz/post/49.html</link><description>### 直接贴代码
 
 &gt; 建议只自己使用，不要公开，否则可能被判断为涉嫌违反CF规则
 
